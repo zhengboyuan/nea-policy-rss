@@ -6,8 +6,26 @@
     <description>非官方 RSS：收录国家能源局最新文件栏目当前公开列表并持续保留历史记录。内容版权归原发布单位。</description>
     <language>zh-cn</language>
     <ttl>360</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 06:45:04 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:06:37 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/zhengboyuan/nea-policy-rss/main/public/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>国家能源局综合司关于向社会公开征求《分布式电源接入电网运行控制规范》等128项行业标准废止意见的公告</title>
+      <link>https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html</link>
+      <guid isPermaLink="true">https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>现就拟废止的128项行业标准公开征求意见，请于2026年12月18日前参照附件2形式将意见反馈至联系邮箱：nb_standard@126.com。
+发布日期：2026-12-11
+来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
+    </item>
+    <item>
+      <title>国家能源局综合司关于向社会公开征求《新型储能项目管理规范》意见的公告</title>
+      <link>https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html</link>
+      <guid isPermaLink="true">https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>欢迎有关单位和社会各界人士提出宝贵意见建议，自本公告发布之日起30日内将书面意见发送至联系邮箱，并在邮件标题注明“XXX（单位或个人）关于《新型储能项目管理规范》的反馈意见”。
+发布日期：2026-12-11
+来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
+    </item>
     <item>
       <title>国家能源局关于修订印发《承装（修、试）电力设施许可证注销管理办法》的通知</title>
       <link>http://www.nea.gov.cn/20261209/d059a729d22d44f9abcdfa98100fdd0b/c.html</link>
