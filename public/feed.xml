@@ -6,8 +6,35 @@
     <description>非官方 RSS：收录国家能源局最新文件栏目当前公开列表并持续保留历史记录。内容版权归原发布单位。</description>
     <language>zh-cn</language>
     <ttl>360</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 13:40:34 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:21:38 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/zhengboyuan/nea-policy-rss/main/public/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>国家能源局综合司关于征集核电零碳电力证书标识设计方案的公告</title>
+      <link>https://www.nea.gov.cn/20261221/291dced6a505428c87d537c27aed85fa/c.html</link>
+      <guid isPermaLink="true">https://www.nea.gov.cn/20261221/291dced6a505428c87d537c27aed85fa/c.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:22:27 +0800</pubDate>
+      <description>按程序公开发布核电零碳电力证书正式标识方案。
+发布日期：2026-12-21
+来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
+    </item>
+    <item>
+      <title>国家能源局关于修订印发《电力并网运行管理规定》的通知</title>
+      <link>https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html</link>
+      <guid isPermaLink="true">https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html</guid>
+      <pubDate>Mon, 21 Dec 2026 15:15:52 +0800</pubDate>
+      <description>（三）调度自动化技术指导和管理内容包括：1. 发电侧并网主体调度自动化设备的功能、性能参数和运行是否满足国家和行业有关标准、规定的要求。
+发布日期：2026-12-21
+来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
+    </item>
+    <item>
+      <title>国家能源局关于电力市场典型违规案件的通报</title>
+      <link>https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html</link>
+      <guid isPermaLink="true">https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html</guid>
+      <pubDate>Mon, 21 Dec 2026 14:37:38 +0800</pubDate>
+      <description>该行为违反了《电力市场运行基本规则》第十六条“经营主体之间不得实行串通报价、哄抬价格以及扰乱市场秩序等行为”的规定。
+发布日期：2026-12-21
+来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
+    </item>
     <item>
       <title>国家能源局综合司关于公布地热能高质量开发利用试点项目名单的通知</title>
       <link>http://www.nea.gov.cn/20261218/dd6f1916e0f541bdaecee861b84b8f43/c.html</link>
