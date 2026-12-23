@@ -6,7 +6,7 @@
     <description>非官方 RSS：收录国家能源局最新文件栏目当前公开列表并持续保留历史记录。内容版权归原发布单位。</description>
     <language>zh-cn</language>
     <ttl>360</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 14:00:11 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:49:16 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/zhengboyuan/nea-policy-rss/main/public/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>国家能源局综合司关于征集核电零碳电力证书标识设计方案的公告</title>
@@ -32,6 +32,15 @@
       <guid isPermaLink="true">https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html</guid>
       <pubDate>Mon, 21 Dec 2026 14:37:38 +0800</pubDate>
       <description>该行为违反了《电力市场运行基本规则》第十六条“经营主体之间不得实行串通报价、哄抬价格以及扰乱市场秩序等行为”的规定。
+发布日期：2026-12-21
+来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
+    </item>
+    <item>
+      <title>国家能源局综合司关于向社会公开征求2026年能源领域拟补充立项行业标准制修订计划意见的公告</title>
+      <link>https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html</link>
+      <guid isPermaLink="true">https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>为便于汇总，请将书面意见电子版发送至联系邮箱，并在邮件标题注明“XXX（单位或个人）关于2026年能源领域拟补充立项行业标准制修订计划的反馈意见”。
 发布日期：2026-12-21
 来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
     </item>
