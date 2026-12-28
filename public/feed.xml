@@ -6,8 +6,17 @@
     <description>非官方 RSS：收录国家能源局最新文件栏目当前公开列表并持续保留历史记录。内容版权归原发布单位。</description>
     <language>zh-cn</language>
     <ttl>360</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 14:33:26 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:28:19 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/zhengboyuan/nea-policy-rss/main/public/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>国家能源局公告 2026年第7号</title>
+      <link>https://www.nea.gov.cn/20261228/2fcc9d55f7a44ef5a9c33a630c28787d/c.html</link>
+      <guid isPermaLink="true">https://www.nea.gov.cn/20261228/2fcc9d55f7a44ef5a9c33a630c28787d/c.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:35:23 +0800</pubDate>
+      <description>"国家能源局公告2026年第7号为深入贯彻能源安全新战略和创新驱动发展战略，加快完善能源科技创新平台体系，支撑高水平能源科技自立自强，根据《国家能源局研发创新平台管理办法》（国能发科技规〔2026〕110号）和《国家能源局综合司关于组织开展“十四五”第一批“赛马争先”创新平台综合评价工作的通知》（国能综通科技〔2026〕54号）有关要求，国家能源局组织完成了“十四五”第一批“赛马争先”创新平台综合评"
+发布日期：2026-12-28
+来源：国家能源局最新文件栏目。点击原文查看正文或附件。</description>
+    </item>
     <item>
       <title>国家能源局综合司关于向社会公开征求2026年能源领域拟补充立项行业标准制修订计划意见的公告</title>
       <link>https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html</link>
